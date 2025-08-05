@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Landing Page - Minha Empresa</title>
+</head>
+<body>
+
+  <!-- cabeçalho com links que navegam para as seções -->
+  <header>
+    <h1>Minha Empresa</h1>
+    <nav>
+      <a href="#home">Início</a>
+      <a href="#beneficios">Benefícios</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- seção principal -->
+  <section id="home" class="hero">
+    <h2>Transforme suas ideias em realidade</h2>
+    <p>Aprenda, experimente e construa. Esta landing page é sua base para treinar HTML e CSS do zero, com estrutura real e fácil de customizar.</p>
+    <button class="btn" onclick="document.querySelector('#beneficios').scrollIntoView({behavior: 'smooth'})">
+      Ver Benefícios
+    </button>
+  </section>
+
+  <!-- seção de benefícios -->
+  <section id="beneficios" class="benefits-wrapper">
+    <h2 style="text-align:center; font-size:2rem; margin-bottom:10px;">Benefícios</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <h3>Atendimento Personalizado</h3>
+        <p>Cada cliente recebe suporte dedicado e soluções adaptadas às suas necessidades.</p>
+      </div>
+      <div class="benefit">
+        <h3>Resultados Rápidos</h3>
+        <p>Entregamos projetos com eficiência, sem abrir mão da qualidade.</p>
+      </div>
+      <div class="benefit">
+        <h3>Tecnologia de Ponta</h3>
+        <p>Utilizamos as ferramentas mais modernas para garantir inovação e desempenho.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- exemplo de seção de contato simples -->
+  <section id="contato" style="padding:40px 20px; max-width:900px; margin:0 auto;">
+    <div style="background:white; padding:25px; border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,0.04);">
+      <h2 style="margin-bottom:10px;">Fale com a gente</h2>
+      <p style="margin-bottom:15px;">Quer saber mais? Preencha seu e-mail e a gente entra em contato:</p>
+      <form style="display:flex; flex-wrap:wrap; gap:10px;">
+        <input type="email" placeholder="seu@exemplo.com" required
+          style="flex:1; padding:12px; border:1px solid #ccc; border-radius:5px; min-width:200px;" />
+        <button type="submit"
+          style="padding:12px 25px; background:#2f855a; color:white; border:none; border-radius:5px; cursor:pointer; font-weight:600;">
+          Enviar
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- rodapé -->
+  <footer>
+    <p>© 2025 Minha Empresa. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
